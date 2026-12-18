@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://trihtien6.github.io/hydrofit/sitemap.xml
