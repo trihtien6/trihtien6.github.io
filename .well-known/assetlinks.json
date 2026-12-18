@@ -1,10 +1,13 @@
 [
   {
-    "relation": ["delegate_permission/common.handle_all_urls"],
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
     "target": {
       "namespace": "android_app",
       "package_name": "io.github.trihtien6.hydrofit",
       "sha256_cert_fingerprints": [
+        "F7:AC:82:C1:4A:AA:9F:D1:52:9C:B9:BD:B1:C9:48:58:D7:38:27:9F:B3:D6:B7:B5:C5:C0:93:D4:7E:7C:36:68",
         "F5:73:95:6E:E0:4E:D4:EF:52:2C:62:BB:07:51:44:35:0B:10:2D:2B:65:9A:76:12:F7:F6:B4:1E:9A:9D:1A:98"
       ]
     }
